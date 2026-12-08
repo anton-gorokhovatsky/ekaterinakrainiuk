@@ -1122,7 +1122,7 @@ summary:focus-visible .disclosure { background: var(--acid); color: #101216; box
 .telegram-team-photo figcaption { margin-top: var(--space-2); font-size: var(--text-label); color: var(--muted); }
 .coach-statement .telegram-race-photo { width: 100%; max-width: 24rem; aspect-ratio: 533 / 800; object-fit: contain; }
 .telegram-photo-source { display: inline-block; margin-top: var(--space-3); }
-.telegram-coach-note { max-width: 48ch; margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid #fff5; }
+.telegram-coach-note { max-width: 48ch; margin-top: var(--space-8); }
 .telegram-coach-note > a { display: inline-block; margin-top: var(--space-3); font-size: var(--text-small); }
 .telegram-result-note { margin-top: var(--space-6); max-width: 58ch; font-size: var(--text-body); }
 .telegram-result-note > a { display: inline-block; margin-top: var(--space-3); font-size: var(--text-small); }
