@@ -24,38 +24,12 @@
     "height": 625
   },
   {
-    "file": "04-IMG_7795.jpg",
-    "url": "https://static.tildacdn.ink/tild3338-6665-4238-b635-626332653032/IMG_7795.jpg",
-    "bytes": 702078,
-    "output": "assets/images/cycling.webp",
-    "width": 1200,
-    "height": 1200
-  },
-  {
-    "file": "05-IMG_1078_2.jpg",
-    "url": "https://static.tildacdn.ink/tild3436-6635-4964-a137-386336336633/IMG_1078_2.jpg",
-    "bytes": 308314,
-    "output": "assets/images/run-session.webp",
-    "width": 1200,
-    "height": 900
-  },
-  {
     "file": "06-photo_2025-10-22_154.jpeg",
     "url": "https://static.tildacdn.ink/tild3030-6664-4532-a130-343662666165/photo_2025-10-22_154.jpeg",
     "bytes": 101520,
     "output": "assets/images/swimming.webp",
     "width": 1080,
     "height": 720
-  },
-  {
-    "file": "IMG_0865.HEIC",
-    "source": "Исходник предоставлен Катей через владельца сайта 8 октября 2026 года.",
-    "bytes": 1554398,
-    "output": "assets/images/team-training.webp",
-    "width": 1600,
-    "height": 1200,
-    "processing": "Полный кадр без обрезки, пропорциональное уменьшение и конвертация в WebP.",
-    "replaces": "07-IMG_0867.jpg"
   },
   {
     "file": "08-IMG_3324.jpg",
